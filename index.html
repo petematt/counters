@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <script>window.__APP_VERSION__ = "0.3.5";
-window.__COMMIT_HASH__ = "a014b23";
+    <script>window.__APP_VERSION__ = "0.4.4";
+window.__COMMIT_HASH__ = "c92d09f";
 window.__IS_DIRTY__ = false;</script>
 
     <meta charset="UTF-8" />
@@ -98,11 +98,11 @@ window.__IS_DIRTY__ = false;</script>
         root.setAttribute("data-layout", savedLayout);
       })();
     </script>
-    <script type="module" crossorigin src="./assets/main-C_StkVUy.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/palettes-Bg6VGpQG.js">
+    <script type="module" crossorigin src="./assets/main-CB9qs23u.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/palettes-DQZasilc.js">
     <link rel="modulepreload" crossorigin href="./assets/logger-CEcUDWov.js">
-    <link rel="stylesheet" crossorigin href="./assets/palettes-CXeKeeoR.css">
-  </head>
+    <link rel="stylesheet" crossorigin href="./assets/palettes-USE6Z98F.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <!-- Subtle ambient background gradient influenced by the current leader -->
     <div id="ambient-backdrop" class="ambient-backdrop" aria-hidden="true"></div>
@@ -199,13 +199,20 @@ window.__IS_DIRTY__ = false;</script>
         >
           <svg
             aria-hidden="true"
+            class="accent-badge-svg"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
             width="22"
             height="22"
-            fill="currentColor"
           >
-            <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2h6z" />
+            <circle cx="12" cy="12" r="11.25" class="accent-badge-fill accent-badge-circle" />
+            <path
+              d="M12 6.25v11.5M6.25 12h11.5"
+              class="accent-badge-mark"
+              stroke-width="2.55"
+              stroke-linecap="round"
+              fill="none"
+            />
           </svg>
         </button>
         <button
@@ -518,17 +525,29 @@ window.__IS_DIRTY__ = false;</script>
             fill="currentColor"
           >
             <defs>
-              <mask id="plus-mask-nav">
+              <mask id="plus-minus-mask-nav">
                 <rect width="24" height="24" fill="white" />
                 <path
-                  d="M12 6v12M6 12h12"
+                  d="M2.5 21.5L21.5 2.5"
                   stroke="black"
-                  stroke-width="2.625"
+                  stroke-width="2"
+                />
+                <path
+                  d="M6 8.5h5M13 15.5h5M15.5 13v5"
+                  stroke="black"
+                  stroke-width="2.1"
                   stroke-linecap="round"
                 />
               </mask>
             </defs>
-            <circle cx="12" cy="12" r="11.25" mask="url(#plus-mask-nav)" />
+            <rect
+              x="3"
+              y="3"
+              width="18"
+              height="18"
+              rx="2.5"
+              mask="url(#plus-minus-mask-nav)"
+            />
           </svg>
         </span>
         <span class="nav-text">Counters</span>
