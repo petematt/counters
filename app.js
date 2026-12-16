@@ -5328,14 +5328,14 @@ import {
           '<path class="picker-shape-path" d="M32,74 V38 C32,20 66,20 66,38 V49 L76,44 C84,40 89,50 82,56 L66,68 V74 H32 Z" /><rect class="picker-shape-path" x="28" y="74" width="42" height="14" rx="5" />',
       },
       {
-        name: "candle",
-        markup:
-          '<rect class="picker-shape-path" x="34" y="42" width="32" height="46" rx="5" /><path class="picker-shape-path" d="M50,10 C60,21 62,31 50,36 C38,31 40,21 50,10 Z" /><path class="picker-shape-detail" d="M24,88 H76" />',
-      },
-      {
         name: "gingerbread",
         markup:
           '<path class="picker-shape-path" d="M50,13 C59,13 65,20 64,29 C63,34 59,37 59,39 L78,41 C84,42 84,52 77,53 L62,55 L70,80 C72,87 62,90 58,83 L50,69 L42,83 C38,90 28,87 30,80 L38,55 L23,53 C16,52 16,42 22,41 L41,39 C41,37 37,34 36,29 C35,20 41,13 50,13 Z" />',
+      },
+      {
+        name: "snowman",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="67" r="22" /><circle class="picker-shape-path" cx="50" cy="34" r="14" /><path class="picker-shape-detail" d="M35,21 H65 M40,21 V11 H60 V21" />',
       },
       {
         name: "star-of-david",
@@ -5346,6 +5346,194 @@ import {
         name: "dreidel",
         markup:
           '<path class="picker-shape-path" d="M44,12 H56 V28 H76 V60 L50,89 L24,60 V28 H44 Z" /><path class="picker-shape-detail" d="M24,60 H76" />',
+      },
+    ],
+    "new-year": [
+      {
+        name: "firework",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="50" r="10" /><path class="picker-shape-detail" d="M50,12 V30 M50,70 V88 M12,50 H30 M70,50 H88 M23,23 L36,36 M64,64 L77,77 M77,23 L64,36 M36,64 L23,77" />',
+      },
+      {
+        name: "sparkler",
+        markup:
+          '<path class="picker-shape-path" d="M50,10 Q54,44 90,50 Q54,56 50,90 Q46,56 10,50 Q46,44 50,10 Z" />',
+      },
+      {
+        name: "champagne",
+        markup:
+          '<path class="picker-shape-path" d="M35,14 H65 L60,46 C59,55 41,55 40,46 Z" /><path class="picker-shape-detail" d="M50,53 V84 M34,86 H66 M44,28 H56" />',
+      },
+      {
+        name: "party-hat",
+        markup:
+          '<polygon class="picker-shape-path" points="50,16 80,84 20,84" /><circle class="picker-shape-path" cx="50" cy="14" r="7" /><path class="picker-shape-detail" d="M34,54 L66,46 M26,72 L74,64" />',
+      },
+      {
+        name: "balloon",
+        markup:
+          '<path class="picker-shape-path" d="M50,12 C30,12 22,27 22,43 C22,60 38,71 50,74 C62,71 78,60 78,43 C78,27 70,12 50,12 Z" /><path class="picker-shape-detail" d="M50,74 C45,82 55,84 50,92" />',
+      },
+      {
+        name: "clock",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="50" r="36" /><path class="picker-shape-detail" d="M50,24 V50 L62,38" />',
+      },
+      {
+        name: "crown",
+        markup:
+          '<path class="picker-shape-path" d="M16,74 L12,30 L34,48 L50,22 L66,48 L88,30 L84,74 Z" /><path class="picker-shape-detail" d="M16,82 H84" />',
+      },
+      {
+        name: "music-note",
+        markup:
+          '<path class="picker-shape-detail" d="M38,72 V24 L76,16 V64" /><circle class="picker-shape-path" cx="29" cy="74" r="11" /><circle class="picker-shape-path" cx="67" cy="66" r="11" />',
+      },
+      {
+        name: "confetti",
+        markup:
+          '<polygon class="picker-shape-path" points="20,82 40,34 66,60" /><path class="picker-shape-detail" d="M52,24 L60,14 M68,36 L82,28 M72,54 L86,52 M46,16 L44,10" />',
+      },
+    ],
+    spring: [
+      {
+        name: "blossom",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="24" r="14" /><circle class="picker-shape-path" cx="75" cy="42" r="14" /><circle class="picker-shape-path" cx="65" cy="72" r="14" /><circle class="picker-shape-path" cx="35" cy="72" r="14" /><circle class="picker-shape-path" cx="25" cy="42" r="14" /><circle class="picker-shape-path" cx="50" cy="50" r="10" />',
+      },
+      {
+        name: "butterfly",
+        markup:
+          '<path class="picker-shape-path" d="M50,44 C36,16 10,20 14,44 C16,54 26,56 34,54 C20,62 20,82 36,80 C44,78 48,68 50,60 C52,68 56,78 64,80 C80,82 80,62 66,54 C74,56 84,54 86,44 C90,20 64,16 50,44 Z" /><path class="picker-shape-detail" d="M50,28 V76" />',
+      },
+      {
+        name: "tulip",
+        markup:
+          '<path class="picker-shape-path" d="M26,24 L40,38 L50,18 L60,38 L74,24 V48 C74,64 62,70 50,70 C38,70 26,64 26,48 Z" /><path class="picker-shape-detail" d="M50,70 V90 M50,82 C36,82 30,74 30,70" />',
+      },
+      {
+        name: "sprout",
+        markup:
+          '<path class="picker-shape-path" d="M50,58 C50,32 70,18 84,22 C84,42 70,58 50,58 Z" /><path class="picker-shape-path" d="M50,64 C50,42 32,28 16,32 C16,52 32,64 50,64 Z" /><path class="picker-shape-detail" d="M50,58 V88" />',
+      },
+      {
+        name: "clover",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="28" r="15" /><circle class="picker-shape-path" cx="72" cy="50" r="15" /><circle class="picker-shape-path" cx="50" cy="72" r="15" /><circle class="picker-shape-path" cx="28" cy="50" r="15" />',
+      },
+      {
+        name: "rainbow",
+        markup:
+          '<path class="picker-shape-detail" d="M12,72 A38,38 0 0 1 88,72 M24,72 A26,26 0 0 1 76,72 M36,72 A14,14 0 0 1 64,72" />',
+      },
+      {
+        name: "umbrella",
+        markup:
+          '<path class="picker-shape-path" d="M12,52 A38,36 0 0 1 88,52 Z" /><path class="picker-shape-detail" d="M50,16 V78 C50,87 64,87 64,78" />',
+      },
+      {
+        name: "raindrop",
+        markup:
+          '<path class="picker-shape-path" d="M50,12 C68,36 78,50 78,62 A28,28 0 1 1 22,62 C22,50 32,36 50,12 Z" />',
+      },
+      {
+        name: "bee",
+        markup:
+          '<ellipse class="picker-shape-path" cx="50" cy="58" rx="22" ry="26" /><path class="picker-shape-path" d="M36,42 C18,22 10,36 28,48 M64,42 C82,22 90,36 72,48" /><path class="picker-shape-detail" d="M30,54 H70 M32,68 H68" />',
+      },
+    ],
+    summer: [
+      {
+        name: "sun",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="50" r="20" /><path class="picker-shape-detail" d="M50,10 V22 M50,78 V90 M10,50 H22 M78,50 H90 M22,22 L30,30 M70,70 L78,78 M78,22 L70,30 M30,70 L22,78" />',
+      },
+      {
+        name: "sunglasses",
+        markup:
+          '<path class="picker-shape-path" d="M12,38 H44 V54 C44,64 36,70 28,70 C20,70 12,64 12,54 Z" /><path class="picker-shape-path" d="M56,38 H88 V54 C88,64 80,70 72,70 C64,70 56,64 56,54 Z" /><path class="picker-shape-detail" d="M44,44 H56" />',
+      },
+      {
+        name: "wave",
+        markup:
+          '<path class="picker-shape-path" d="M12,72 C24,42 46,20 68,26 C80,29 82,42 70,46 C60,48 56,40 62,36 C48,38 42,54 54,62 C66,70 80,68 88,62 V78 H12 Z" />',
+      },
+      {
+        name: "palm",
+        markup:
+          '<path class="picker-shape-path" d="M41,88 C43,72 45,58 47,44 H54 C54,58 55,72 58,88 Z" /><path class="picker-shape-path" d="M49,44 C32,38 18,44 12,56 C24,52 36,52 48,48 Z" /><path class="picker-shape-path" d="M49,42 C36,24 22,22 14,32 C26,32 38,36 48,44 Z" /><path class="picker-shape-path" d="M50,42 C44,24 44,14 52,10 C56,20 56,32 52,42 Z" /><path class="picker-shape-path" d="M51,42 C64,24 78,22 86,32 C74,32 62,36 52,44 Z" /><path class="picker-shape-path" d="M51,44 C68,38 82,44 88,56 C76,52 64,52 52,48 Z" /><path class="picker-shape-detail" d="M28,88 H72" />',
+      },
+      {
+        name: "beach-umbrella",
+        markup:
+          '<path class="picker-shape-path" d="M10,50 A40,34 0 0 1 90,50 Q70,43 50,50 Q30,43 10,50 Z" /><path class="picker-shape-detail" d="M50,10 V88 M50,16 Q34,32 30,48 M50,16 Q66,32 70,48 M34,88 H66" />',
+      },
+      {
+        name: "ice-cream",
+        markup:
+          '<polygon class="picker-shape-path" points="32,48 68,48 50,90" /><path class="picker-shape-path" d="M28,48 C22,36 32,26 40,28 C44,14 56,14 60,28 C68,26 78,36 72,48 Z" />',
+      },
+      {
+        name: "starfish",
+        markup:
+          '<path class="picker-shape-path" d="M50,10 L60,36 L88,38 L66,56 L74,84 L50,68 L26,84 L34,56 L12,38 L40,36 Z" /><circle class="picker-shape-detail" cx="50" cy="50" r="6" />',
+      },
+      {
+        name: "sailboat",
+        markup:
+          '<polygon class="picker-shape-path" points="48,14 78,60 48,60" /><polygon class="picker-shape-path" points="40,26 20,60 40,60" /><path class="picker-shape-path" d="M14,68 H86 L76,84 H24 Z" />',
+      },
+      {
+        name: "pineapple",
+        markup:
+          '<ellipse class="picker-shape-path" cx="50" cy="62" rx="24" ry="26" /><path class="picker-shape-detail" d="M50,36 L36,16 M50,36 V12 M50,36 L64,16 M34,54 L66,70 M66,54 L34,70" />',
+      },
+    ],
+    spooky: [
+      {
+        name: "jack-o-lantern",
+        markup:
+          '<path class="picker-shape-path" d="M46,28 C46,18 52,13 58,15 L55,28 Z" /><path class="picker-shape-path" d="M50,30 C40,24 24,28 18,42 C12,56 16,74 30,82 C38,87 46,86 50,83 C54,86 62,87 70,82 C84,74 88,56 82,42 C76,28 60,24 50,30 Z" /><polygon class="picker-shape-detail" points="35,44 42,54 28,54" /><polygon class="picker-shape-detail" points="65,44 72,54 58,54" /><path class="picker-shape-detail" d="M30,66 L38,73 L45,67 L50,73 L55,67 L62,73 L70,66" />',
+      },
+      {
+        name: "ghost",
+        markup:
+          '<path class="picker-shape-path" d="M22,84 V44 A28,28 0 0 1 78,44 V84 L66,74 L56,84 L50,76 L44,84 L34,74 Z" /><circle class="picker-shape-path" cx="40" cy="46" r="4" /><circle class="picker-shape-path" cx="60" cy="46" r="4" />',
+      },
+      {
+        name: "bat",
+        markup:
+          '<path class="picker-shape-path" d="M50,42 L44,30 L40,42 C28,34 14,34 8,46 C18,48 22,56 22,64 C30,58 38,60 44,68 L50,74 L56,68 C62,60 70,58 78,64 C78,56 82,48 92,46 C86,34 72,34 60,42 L56,30 Z" />',
+      },
+      {
+        name: "witch-hat",
+        markup:
+          '<path class="picker-shape-path" d="M12,78 H88 L70,66 L54,16 L30,66 Z" /><path class="picker-shape-detail" d="M30,66 H70" />',
+      },
+      {
+        name: "spiderweb",
+        markup:
+          '<path class="picker-shape-path" d="M50,12 Q61,24 77,23 Q76,39 88,50 Q76,61 77,77 Q61,76 50,88 Q39,76 23,77 Q24,61 12,50 Q24,39 23,23 Q39,24 50,12 Z" /><path class="picker-shape-detail" d="M50,8 V92 M8,50 H92 M20,20 L80,80 M80,20 L20,80 M50,24 Q58,32 68,32 Q68,42 76,50 Q68,58 68,68 Q58,68 50,76 Q42,68 32,68 Q32,58 24,50 Q32,42 32,32 Q42,32 50,24 Z M50,36 Q55,41 60,40 Q59,45 64,50 Q59,55 60,60 Q55,59 50,64 Q45,59 40,60 Q41,55 36,50 Q41,45 40,40 Q45,41 50,36 Z" />',
+      },
+      {
+        name: "skull",
+        markup:
+          '<path class="picker-shape-path" d="M22,46 A28,28 0 1 1 78,46 C78,58 72,66 66,70 V84 H34 V70 C28,66 22,58 22,46 Z" /><circle class="picker-shape-path" cx="38" cy="48" r="6" /><circle class="picker-shape-path" cx="62" cy="48" r="6" /><path class="picker-shape-detail" d="M44,84 V74 M56,84 V74" />',
+      },
+      {
+        name: "candy",
+        markup:
+          '<circle class="picker-shape-path" cx="50" cy="50" r="22" /><polygon class="picker-shape-path" points="28,44 10,30 10,70 28,56" /><polygon class="picker-shape-path" points="72,44 90,30 90,70 72,56" />',
+      },
+      {
+        name: "autumn-leaf",
+        markup:
+          '<path class="picker-shape-path" d="M50,12 L58,34 L76,26 L68,46 L86,52 L66,64 L70,74 L50,70 L30,74 L34,64 L14,52 L32,46 L24,26 L42,34 Z" /><path class="picker-shape-detail" d="M50,70 V90" />',
+      },
+      {
+        name: "cauldron",
+        markup:
+          '<path class="picker-shape-path" d="M24,38 H76 C84,48 84,70 70,80 C58,88 42,88 30,80 C16,70 16,48 24,38 Z" /><path class="picker-shape-detail" d="M20,38 H80 M38,22 A4,4 0 1 1 38,22.1 M54,16 A5,5 0 1 1 54,16.1 M66,24 A3.5,3.5 0 1 1 66,24.1" />',
       },
     ],
   };

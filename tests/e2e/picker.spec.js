@@ -1,7 +1,7 @@
 import { test, expect } from './fixtures.js';
 import { seed } from './helpers.js';
 
-const T0 = new Date('2026-01-01T00:00:00');
+const T0 = new Date('2026-07-15T12:00:00');
 
 const circles = (page) => page.locator('#picker-circles .picker-circle');
 const winnerCircle = (page) => page.locator('#picker-circles .picker-circle.is-winner');
@@ -721,27 +721,44 @@ test.describe('Picker seasonal shape sets', () => {
     'ornament',
     'bell',
     'mitten',
-    'candle',
     'gingerbread',
+    'snowman',
     'star-of-david',
     'dreidel',
   ];
 
-  test('uses standard shapes on Dec 14 and all 9 holiday shapes on Dec 15 in any year', async ({ page }) => {
-    // Dec 14 -> standard (no active season)
-    await page.clock.install({ time: new Date('2028-12-14T23:59:00') });
-    await page.goto('/');
-    await expect(page.locator('html')).not.toHaveAttribute('data-season');
-    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'standard');
+  test('activates all 5 recurring seasonal shape sets in their annual date windows', async ({ page }) => {
+    const cases = [
+      ['2028-12-14T23:59:00', null, 'standard'],
+      ['2029-12-15T00:00:00', 'holiday', 'holiday'],
+      ['2029-01-01T00:00:00', 'new-year', 'new-year'],
+      ['2029-01-08T00:00:00', null, 'standard'],
+      ['2029-03-18T12:00:00', 'spring', 'spring'],
+      ['2029-04-05T23:59:00', 'spring', 'spring'],
+      ['2029-06-18T12:00:00', 'summer', 'summer'],
+      ['2029-10-20T12:00:00', 'spooky', 'spooky'],
+      ['2029-11-02T23:59:00', 'spooky', 'spooky'],
+    ];
 
-    // Dec 15 -> holiday (recurring annually without per-year config)
-    await page.clock.setFixedTime(new Date('2029-12-15T00:00:00'));
+    await page.clock.install({ time: new Date(cases[0][0]) });
+    await page.goto('/');
+
+    for (const [iso, expectedSeason, expectedShapeSet] of cases) {
+      await page.clock.setFixedTime(new Date(iso));
+      await page.reload();
+      if (expectedSeason) {
+        await expect(page.locator('html')).toHaveAttribute('data-season', expectedSeason);
+      } else {
+        await expect(page.locator('html')).not.toHaveAttribute('data-season');
+      }
+      await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', expectedShapeSet);
+    }
+
+    // Verify all 9 Holiday shapes (including snowman) are allocated on Dec 15
+    await page.clock.setFixedTime(new Date('2029-12-15T12:00:00'));
     await page.reload();
     await page.locator('[data-tab-btn="picker"]').click();
     await expect(page.locator('#picker-stage')).toBeInViewport({ ratio: 0.99 });
-    await expect(page.locator('html')).toHaveAttribute('data-season', 'holiday');
-    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'holiday');
-
     for (let i = 1; i <= 9; i++) {
       await dispatchPointer(page, 'pointerdown', i, 50 + (i % 3) * 80, 90 + Math.floor((i - 1) / 3) * 80);
     }
@@ -772,17 +789,17 @@ test.describe('Picker seasonal shape sets', () => {
     expect(HOLIDAY_SHAPE_NAMES).toContain(shapeAfter);
     await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'holiday');
 
-    // Fresh page load on Jan 1 -> switches back to standard shapes
+    // Fresh page load on Jan 1 -> switches to new-year shapes
     await page.reload();
-    await expect(page.locator('html')).not.toHaveAttribute('data-season');
-    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'standard');
+    await expect(page.locator('html')).toHaveAttribute('data-season', 'new-year');
+    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'new-year');
 
-    // App-wide ?season=holiday and Picker-specific ?shapeSet=holiday overrides work off-season
-    await page.goto('/?season=holiday');
-    await expect(page.locator('html')).toHaveAttribute('data-season', 'holiday');
-    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'holiday');
+    // App-wide ?season= and Picker-specific ?shapeSet= overrides work anytime
+    await page.goto('/?season=spooky');
+    await expect(page.locator('html')).toHaveAttribute('data-season', 'spooky');
+    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'spooky');
 
-    await page.goto('/?shapeSet=holiday');
-    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'holiday');
+    await page.goto('/?shapeSet=summer');
+    await expect(page.locator('#picker-stage')).toHaveAttribute('data-shape-set', 'summer');
   });
 });

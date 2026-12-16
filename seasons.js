@@ -4,6 +4,30 @@
 
 export const SEASONAL_WINDOWS = [
   {
+    id: "new-year",
+    label: "New Year",
+    start: [1, 1],
+    end: [1, 7],
+  },
+  {
+    id: "spring",
+    label: "Spring & Bloom",
+    start: [3, 18],
+    end: [4, 5],
+  },
+  {
+    id: "summer",
+    label: "Summer & Sun",
+    start: [6, 18],
+    end: [6, 30],
+  },
+  {
+    id: "spooky",
+    label: "Spooky & Harvest",
+    start: [10, 20],
+    end: [11, 2],
+  },
+  {
     id: "holiday",
     label: "Holiday",
     start: [12, 15],

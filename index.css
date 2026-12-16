@@ -2343,7 +2343,8 @@ input:checked + .slider-round:before {
 .picker-particle path,
 .picker-particle polygon,
 .picker-particle rect,
-.picker-particle circle {
+.picker-particle circle,
+.picker-particle ellipse {
   fill: var(--particle-color);
 }
 
